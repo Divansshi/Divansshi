@@ -65,12 +65,8 @@ Longer write-ups of the main projects are on [my portfolio](https://divansshi.gi
   <b>Languages</b><br/>
   <img alt="Python, Java, C, C++, C#, JavaScript, Dart, R, HTML, CSS" src="https://skillicons.dev/icons?i=python,java,c,cpp,cs,js,dart,r,html,css&perline=10" /><br/><br/>
   <b>Frameworks and data</b><br/>
-  <img alt="Flask, .NET, Flutter, Firebase, SQLite, OpenCV, TensorFlow" src="https://skillicons.dev/icons?i=flask,dotnet,flutter,firebase,sqlite,opencv,tensorflow&perline=10" /><br/><br/>
-  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-F8A5C2?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img alt="Gemini API" src="https://img.shields.io/badge/Gemini_API-FFB6C1?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-F8A5C2?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-FFB6C1?style=for-the-badge" />
-  <img alt="pytest" src="https://img.shields.io/badge/pytest-F8A5C2?style=for-the-badge&logo=pytest&logoColor=white" /><br/><br/>
+  <img alt="Flask, .NET, Flutter, Firebase, SQLite, OpenCV, TensorFlow" src="https://skillicons.dev/icons?i=flask,dotnet,flutter,firebase,sqlite,opencv,tensorflow&perline=10" /><br/>
+  <img alt="LangGraph, Gemini API, Streamlit, SQL Server, pytest" src="icons/ai-data-testing.svg" /><br/><br/>
   <b>Tools</b><br/>
   <img alt="Git, GitHub, Docker, Linux, AWS, Figma, VS Code" src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,figma,vscode&perline=10" />
 </p>
