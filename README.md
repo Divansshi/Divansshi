@@ -45,7 +45,11 @@ Two people trade skills in person at a partner café, and the swap only counts o
 I built the deck and card management pages: search and tags, drag-to-reorder, bulk add from Excel and the submit-for-review workflow. Every card update checks the owner in SQL.<br/>
 `C#` `ASP.NET Web Forms` `SQL Server` `ADO.NET` `JavaScript`
 
-**Also:** BoutiqueX, a point-of-sale system for a fashion boutique in `x86 NASM` assembly, and an employee attrition analysis in `R`.
+**[Employee Attrition Analysis](https://github.com/Divansshi/Employee-Attrition-Analysis)**: what employees who leave have in common, a statistics project in a team of four<br/>
+I did the pay analysis. People who left had a lower median income (3,912 against 5,171), while the size of their last raise made no difference. Across the whole project, 25.6% of people working overtime left, against 11.6% of the rest. The dataset is fictional.<br/>
+`R` `tidyverse` `rstatix` `caret` `ggplot2`
+
+**Also:** BoutiqueX, a point-of-sale system for a fashion boutique in `x86 NASM` assembly.
 
 Longer write-ups of the main projects are on [my portfolio](https://divansshi.github.io).
 
