@@ -25,6 +25,10 @@ Currently looking for **software engineering internships**.
 
 ### 🚀 Projects
 
+**[Student Learning Gap Analysis](https://github.com/Divansshi/Student-Learning-Gap-Analysis)**: which 20 students a teacher should see this week, and why · [**▶ Live demo**](https://public.tableau.com/app/profile/divansshi.mukunthan/viz/StudentLearningGapAnalysissimulateddata/Weeklylist)<br/>
+I compared four ways of choosing the students on 15.9 million real quiz answers. Picking the lowest marks found 15 of 20 who went on to struggle, against 5 at random, and a regression barely beat it. Each mistake also gets a likely reason, which I tested on simulated students. The live demo uses simulated students only.<br/>
+`Python` `SQL` `DuckDB` `pandas` `scikit-learn` `Tableau` `pytest`
+
 **[Research Assistant Agent](https://github.com/Divansshi/research-assistant-agent)**: a LangGraph agent that answers research questions with citations · [**▶ Video**](https://youtu.be/IY8zFioX17k)<br/>
 It plans the search, picks between web, arXiv and a local knowledge base, then fact-checks its own answer against the sources. Conversations are saved to SQLite, so follow-ups still work after a restart. If a tool or model fails, it switches to a backup.<br/>
 `Python` `LangGraph` `LangChain` `Gemini` `Streamlit` `SQLite` `pytest`
